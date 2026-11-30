@@ -1,0 +1,7 @@
+streamlit
+folium
+streamlit-folium
+h3>=4.0.0
+scikit-learn
+pandas
+numpy
